@@ -1,0 +1,46 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html,
+body {
+    width: 100%;
+    height: 100%;
+}
+
+body {
+    overflow: hidden;
+    background: #1a0514;
+}
+
+#canvas {
+    position: fixed;
+    inset: 0;
+
+    width: 100vw;
+    height: 100vh;
+
+    display: block;
+}
+
+#closeText {
+    position: fixed;
+
+    left: 50%;
+    bottom: 22px;
+
+    transform: translateX(-50%);
+
+    color: white;
+
+    font-family: Arial, sans-serif;
+    font-size: 10px;
+    font-style: italic;
+
+    opacity: 0.8;
+
+    pointer-events: none;
+    white-space: nowrap;
+}
